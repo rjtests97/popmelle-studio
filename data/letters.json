@@ -1,0 +1,160 @@
+{
+  "$schema": "popmelle.letters.v1",
+  "units": "inches",
+  "notes": [
+    "Chenille letter patches. Uniform height, VARIABLE width - this is why centering must sum real widths.",
+    "WIDTHS BELOW ARE ESTIMATES. Measure your actual stock with calipers and replace them. Height is likely accurate; widths are not.",
+    "Gold glitter border is part of the patch and included in these dimensions."
+  ],
+  "heightIn": 2.17,
+  "letterGapIn": 0.12,
+  "wordGapIn": 0.55,
+  "colors": [
+    {
+      "id": "white",
+      "label": "White",
+      "inStock": true
+    },
+    {
+      "id": "baby-blue",
+      "label": "Baby Blue",
+      "inStock": true
+    },
+    {
+      "id": "lavender",
+      "label": "Lavender",
+      "inStock": true
+    },
+    {
+      "id": "pink",
+      "label": "Pink",
+      "inStock": true
+    },
+    {
+      "id": "hot-pink",
+      "label": "Hot Pink",
+      "inStock": true
+    },
+    {
+      "id": "purple",
+      "label": "Purple",
+      "inStock": true
+    },
+    {
+      "id": "teal",
+      "label": "Teal",
+      "inStock": true
+    },
+    {
+      "id": "yellow",
+      "label": "Yellow",
+      "inStock": true
+    },
+    {
+      "id": "neon-yellow",
+      "label": "Neon Yellow",
+      "inStock": true
+    },
+    {
+      "id": "neon-green",
+      "label": "Neon Green",
+      "inStock": true
+    },
+    {
+      "id": "orange",
+      "label": "Orange",
+      "inStock": true
+    }
+  ],
+  "assetPattern": "/letters/{LETTER}-{color}.png",
+  "metrics": {
+    "A": {
+      "widthIn": 1.85
+    },
+    "B": {
+      "widthIn": 1.75
+    },
+    "C": {
+      "widthIn": 1.8
+    },
+    "D": {
+      "widthIn": 1.8
+    },
+    "E": {
+      "widthIn": 1.65
+    },
+    "F": {
+      "widthIn": 1.6
+    },
+    "G": {
+      "widthIn": 1.85
+    },
+    "H": {
+      "widthIn": 1.85
+    },
+    "I": {
+      "widthIn": 0.95
+    },
+    "J": {
+      "widthIn": 1.5
+    },
+    "K": {
+      "widthIn": 1.85
+    },
+    "L": {
+      "widthIn": 1.6
+    },
+    "M": {
+      "widthIn": 2.08
+    },
+    "N": {
+      "widthIn": 1.9
+    },
+    "O": {
+      "widthIn": 1.9
+    },
+    "P": {
+      "widthIn": 1.7
+    },
+    "Q": {
+      "widthIn": 1.95
+    },
+    "R": {
+      "widthIn": 1.8
+    },
+    "S": {
+      "widthIn": 1.7
+    },
+    "T": {
+      "widthIn": 1.7
+    },
+    "U": {
+      "widthIn": 1.85
+    },
+    "V": {
+      "widthIn": 1.9
+    },
+    "W": {
+      "widthIn": 2.08
+    },
+    "X": {
+      "widthIn": 1.85
+    },
+    "Y": {
+      "widthIn": 1.8
+    },
+    "Z": {
+      "widthIn": 1.7
+    }
+  },
+  "layout": {
+    "algorithm": "sum-widths-center",
+    "steps": [
+      "naturalWidth = sum(metrics[c].widthIn) + letterGapIn * (n-1)",
+      "if naturalWidth <= printArea.widthIn: place at x = centerX - naturalWidth/2",
+      "else: FLAG - name does not fit. Do not silently shrink: patches are physical and cannot be resized.",
+      "overflow options: (a) recommend next jacket size up, (b) split onto two lines if printArea.heightIn allows 2 * heightIn + 0.4, (c) shorten to nickname"
+    ],
+    "baselineYIn": "printArea.yIn + printArea.heightIn * 0.18"
+  }
+}

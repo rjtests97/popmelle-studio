@@ -1,0 +1,493 @@
+{
+  "$schema": "popmelle.jacket-sizes.v1",
+  "units": "inches",
+  "notes": [
+    "Origin (0,0) = top-left of back panel bounding box. x right, y down.",
+    "backPanel.widthIn = chestCircumferenceIn / 2.",
+    "printArea derived: side margin ~7% of back width; yoke 24% of length; hem 13% of length.",
+    "VERIFY against 2-3 physical jackets before production use, especially yoke/hem depths.",
+    "typicalMaxLetters is guidance only - the fit engine must sum real letter widths."
+  ],
+  "render": {
+    "screenPPI": 40,
+    "exportPPI": 300
+  },
+  "sizes": [
+    {
+      "size": 1,
+      "years": "1-2 Years",
+      "garment": {
+        "chestCircumferenceIn": 23,
+        "shoulderIn": 9.5,
+        "sleeveIn": 12,
+        "lengthIn": 14
+      },
+      "backPanel": {
+        "widthIn": 11.5,
+        "heightIn": 14,
+        "centerXIn": 5.75
+      },
+      "printArea": {
+        "xIn": 0.75,
+        "yIn": 3.36,
+        "widthIn": 10.0,
+        "heightIn": 8.82
+      },
+      "yokeDepthIn": 3.36,
+      "hemDepthIn": 1.82,
+      "crownZone": {
+        "centerXIn": 5.75,
+        "centerYIn": 1.85,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 2.02
+      },
+      "typicalMaxLetters": 5,
+      "canvas": {
+        "widthIn": 13.5,
+        "heightIn": 16
+      }
+    },
+    {
+      "size": 2,
+      "years": "2-3 Years",
+      "garment": {
+        "chestCircumferenceIn": 24,
+        "shoulderIn": 10,
+        "sleeveIn": 13.5,
+        "lengthIn": 15
+      },
+      "backPanel": {
+        "widthIn": 12.0,
+        "heightIn": 15,
+        "centerXIn": 6.0
+      },
+      "printArea": {
+        "xIn": 0.75,
+        "yIn": 3.6,
+        "widthIn": 10.5,
+        "heightIn": 9.45
+      },
+      "yokeDepthIn": 3.6,
+      "hemDepthIn": 1.95,
+      "crownZone": {
+        "centerXIn": 6.0,
+        "centerYIn": 1.98,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 2.16
+      },
+      "typicalMaxLetters": 5,
+      "canvas": {
+        "widthIn": 14.0,
+        "heightIn": 17
+      }
+    },
+    {
+      "size": 3,
+      "years": "3-4 Years",
+      "garment": {
+        "chestCircumferenceIn": 25.5,
+        "shoulderIn": 10.5,
+        "sleeveIn": 14.5,
+        "lengthIn": 16
+      },
+      "backPanel": {
+        "widthIn": 12.75,
+        "heightIn": 16,
+        "centerXIn": 6.38
+      },
+      "printArea": {
+        "xIn": 1.0,
+        "yIn": 3.84,
+        "widthIn": 10.75,
+        "heightIn": 10.08
+      },
+      "yokeDepthIn": 3.84,
+      "hemDepthIn": 2.08,
+      "crownZone": {
+        "centerXIn": 6.38,
+        "centerYIn": 2.11,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 2.3
+      },
+      "typicalMaxLetters": 5,
+      "canvas": {
+        "widthIn": 14.75,
+        "heightIn": 18
+      }
+    },
+    {
+      "size": 4,
+      "years": "4-5 Years",
+      "garment": {
+        "chestCircumferenceIn": 27,
+        "shoulderIn": 11,
+        "sleeveIn": 15.5,
+        "lengthIn": 17
+      },
+      "backPanel": {
+        "widthIn": 13.5,
+        "heightIn": 17,
+        "centerXIn": 6.75
+      },
+      "printArea": {
+        "xIn": 1.0,
+        "yIn": 4.08,
+        "widthIn": 11.5,
+        "heightIn": 10.71
+      },
+      "yokeDepthIn": 4.08,
+      "hemDepthIn": 2.21,
+      "crownZone": {
+        "centerXIn": 6.75,
+        "centerYIn": 2.24,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 2.45
+      },
+      "typicalMaxLetters": 6,
+      "canvas": {
+        "widthIn": 15.5,
+        "heightIn": 19
+      }
+    },
+    {
+      "size": 5,
+      "years": "5-6 Years",
+      "garment": {
+        "chestCircumferenceIn": 28,
+        "shoulderIn": 11.5,
+        "sleeveIn": 16.5,
+        "lengthIn": 18
+      },
+      "backPanel": {
+        "widthIn": 14.0,
+        "heightIn": 18,
+        "centerXIn": 7.0
+      },
+      "printArea": {
+        "xIn": 1.0,
+        "yIn": 4.32,
+        "widthIn": 12.0,
+        "heightIn": 11.34
+      },
+      "yokeDepthIn": 4.32,
+      "hemDepthIn": 2.34,
+      "crownZone": {
+        "centerXIn": 7.0,
+        "centerYIn": 2.38,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 2.59
+      },
+      "typicalMaxLetters": 6,
+      "canvas": {
+        "widthIn": 16.0,
+        "heightIn": 20
+      }
+    },
+    {
+      "size": 6,
+      "years": "6-7 Years",
+      "garment": {
+        "chestCircumferenceIn": 29,
+        "shoulderIn": 12,
+        "sleeveIn": 17.5,
+        "lengthIn": 19
+      },
+      "backPanel": {
+        "widthIn": 14.5,
+        "heightIn": 19,
+        "centerXIn": 7.25
+      },
+      "printArea": {
+        "xIn": 1.0,
+        "yIn": 4.56,
+        "widthIn": 12.5,
+        "heightIn": 11.97
+      },
+      "yokeDepthIn": 4.56,
+      "hemDepthIn": 2.47,
+      "crownZone": {
+        "centerXIn": 7.25,
+        "centerYIn": 2.51,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 2.74
+      },
+      "typicalMaxLetters": 6,
+      "canvas": {
+        "widthIn": 16.5,
+        "heightIn": 21
+      }
+    },
+    {
+      "size": 7,
+      "years": "7-8 Years",
+      "garment": {
+        "chestCircumferenceIn": 30,
+        "shoulderIn": 12.5,
+        "sleeveIn": 18.5,
+        "lengthIn": 20
+      },
+      "backPanel": {
+        "widthIn": 15.0,
+        "heightIn": 20,
+        "centerXIn": 7.5
+      },
+      "printArea": {
+        "xIn": 1.0,
+        "yIn": 4.8,
+        "widthIn": 13.0,
+        "heightIn": 12.6
+      },
+      "yokeDepthIn": 4.8,
+      "hemDepthIn": 2.6,
+      "crownZone": {
+        "centerXIn": 7.5,
+        "centerYIn": 2.64,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 2.88
+      },
+      "typicalMaxLetters": 7,
+      "canvas": {
+        "widthIn": 17.0,
+        "heightIn": 22
+      }
+    },
+    {
+      "size": 8,
+      "years": "8-9 Years",
+      "garment": {
+        "chestCircumferenceIn": 31,
+        "shoulderIn": 13,
+        "sleeveIn": 19.5,
+        "lengthIn": 21
+      },
+      "backPanel": {
+        "widthIn": 15.5,
+        "heightIn": 21,
+        "centerXIn": 7.75
+      },
+      "printArea": {
+        "xIn": 1.0,
+        "yIn": 5.04,
+        "widthIn": 13.5,
+        "heightIn": 13.23
+      },
+      "yokeDepthIn": 5.04,
+      "hemDepthIn": 2.73,
+      "crownZone": {
+        "centerXIn": 7.75,
+        "centerYIn": 2.77,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 3.02
+      },
+      "typicalMaxLetters": 7,
+      "canvas": {
+        "widthIn": 17.5,
+        "heightIn": 23
+      }
+    },
+    {
+      "size": 9,
+      "years": "9-10 Years",
+      "garment": {
+        "chestCircumferenceIn": 32,
+        "shoulderIn": 14,
+        "sleeveIn": 20.5,
+        "lengthIn": 22
+      },
+      "backPanel": {
+        "widthIn": 16.0,
+        "heightIn": 22,
+        "centerXIn": 8.0
+      },
+      "printArea": {
+        "xIn": 1.0,
+        "yIn": 5.28,
+        "widthIn": 14.0,
+        "heightIn": 13.86
+      },
+      "yokeDepthIn": 5.28,
+      "hemDepthIn": 2.86,
+      "crownZone": {
+        "centerXIn": 8.0,
+        "centerYIn": 2.9,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 3.17
+      },
+      "typicalMaxLetters": 7,
+      "canvas": {
+        "widthIn": 18.0,
+        "heightIn": 24
+      }
+    },
+    {
+      "size": 10,
+      "years": "10-11 Years",
+      "garment": {
+        "chestCircumferenceIn": 33,
+        "shoulderIn": 14.5,
+        "sleeveIn": 21.5,
+        "lengthIn": 23
+      },
+      "backPanel": {
+        "widthIn": 16.5,
+        "heightIn": 23,
+        "centerXIn": 8.25
+      },
+      "printArea": {
+        "xIn": 1.25,
+        "yIn": 5.52,
+        "widthIn": 14.0,
+        "heightIn": 14.49
+      },
+      "yokeDepthIn": 5.52,
+      "hemDepthIn": 2.99,
+      "crownZone": {
+        "centerXIn": 8.25,
+        "centerYIn": 3.04,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 3.31
+      },
+      "typicalMaxLetters": 7,
+      "canvas": {
+        "widthIn": 18.5,
+        "heightIn": 25
+      }
+    },
+    {
+      "size": 11,
+      "years": "11-12 Years",
+      "garment": {
+        "chestCircumferenceIn": 36,
+        "shoulderIn": 15.5,
+        "sleeveIn": 22.5,
+        "lengthIn": 24
+      },
+      "backPanel": {
+        "widthIn": 18.0,
+        "heightIn": 24,
+        "centerXIn": 9.0
+      },
+      "printArea": {
+        "xIn": 1.25,
+        "yIn": 5.76,
+        "widthIn": 15.5,
+        "heightIn": 15.12
+      },
+      "yokeDepthIn": 5.76,
+      "hemDepthIn": 3.12,
+      "crownZone": {
+        "centerXIn": 9.0,
+        "centerYIn": 3.17,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 3.46
+      },
+      "typicalMaxLetters": 8,
+      "canvas": {
+        "widthIn": 20.0,
+        "heightIn": 26
+      }
+    },
+    {
+      "size": 12,
+      "years": "12-13 Years",
+      "garment": {
+        "chestCircumferenceIn": 37,
+        "shoulderIn": 16.5,
+        "sleeveIn": 23,
+        "lengthIn": 25
+      },
+      "backPanel": {
+        "widthIn": 18.5,
+        "heightIn": 25,
+        "centerXIn": 9.25
+      },
+      "printArea": {
+        "xIn": 1.25,
+        "yIn": 6.0,
+        "widthIn": 16.0,
+        "heightIn": 15.75
+      },
+      "yokeDepthIn": 6.0,
+      "hemDepthIn": 3.25,
+      "crownZone": {
+        "centerXIn": 9.25,
+        "centerYIn": 3.3,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 3.6
+      },
+      "typicalMaxLetters": 8,
+      "canvas": {
+        "widthIn": 20.5,
+        "heightIn": 27
+      }
+    },
+    {
+      "size": 13,
+      "years": "13-14 Years",
+      "garment": {
+        "chestCircumferenceIn": 37,
+        "shoulderIn": 17,
+        "sleeveIn": 24,
+        "lengthIn": 26
+      },
+      "backPanel": {
+        "widthIn": 18.5,
+        "heightIn": 26,
+        "centerXIn": 9.25
+      },
+      "printArea": {
+        "xIn": 1.25,
+        "yIn": 6.24,
+        "widthIn": 16.0,
+        "heightIn": 16.38
+      },
+      "yokeDepthIn": 6.24,
+      "hemDepthIn": 3.38,
+      "crownZone": {
+        "centerXIn": 9.25,
+        "centerYIn": 3.43,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 3.74
+      },
+      "typicalMaxLetters": 8,
+      "canvas": {
+        "widthIn": 20.5,
+        "heightIn": 28
+      }
+    },
+    {
+      "size": 14,
+      "years": "14-15 Years",
+      "garment": {
+        "chestCircumferenceIn": 39,
+        "shoulderIn": 17,
+        "sleeveIn": 24.5,
+        "lengthIn": 26.5
+      },
+      "backPanel": {
+        "widthIn": 19.5,
+        "heightIn": 26.5,
+        "centerXIn": 9.75
+      },
+      "printArea": {
+        "xIn": 1.25,
+        "yIn": 6.36,
+        "widthIn": 17.0,
+        "heightIn": 16.69
+      },
+      "yokeDepthIn": 6.36,
+      "hemDepthIn": 3.45,
+      "crownZone": {
+        "centerXIn": 9.75,
+        "centerYIn": 3.5,
+        "maxWidthIn": 3.0,
+        "maxHeightIn": 3.82
+      },
+      "typicalMaxLetters": 9,
+      "canvas": {
+        "widthIn": 21.5,
+        "heightIn": 28.5
+      }
+    }
+  ]
+}

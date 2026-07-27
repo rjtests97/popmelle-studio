@@ -1,0 +1,3 @@
+Drop letter PNGs here: A-white.png, A-pink.png, M-lavender.png ...
+Colour ids come from data/letters.json. Transparent background, trimmed to the
+gold border. Until a file exists, the app draws a vector stand-in.

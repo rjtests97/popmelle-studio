@@ -1,0 +1,746 @@
+{
+  "$schema": "popmelle.patches.v1",
+  "units": "inches",
+  "notes": [
+    "Physical patch dimensions. These do NOT scale with jacket size - a 2in heart is 2in on every jacket.",
+    "Measure your real stock and correct widthIn/heightIn. These are estimates from the supplier sheet.",
+    "licensed:true marks third-party IP. Use photographs of the physical patches you purchased as the image asset.",
+    "placeholderGlyph selects the vector stand-in drawn when no PNG exists at the image path."
+  ],
+  "categories": [
+    "Accessories",
+    "Animals",
+    "Brand",
+    "Emoji",
+    "Fantasy",
+    "Flowers",
+    "Hearts",
+    "Nature",
+    "Princess",
+    "Space",
+    "Sports",
+    "Stars",
+    "Superheroes",
+    "Text",
+    "Vehicles"
+  ],
+  "colorFilters": [
+    "Pink",
+    "Hot Pink",
+    "Blue",
+    "Purple",
+    "Teal",
+    "Gold",
+    "White",
+    "Black",
+    "Red",
+    "Yellow",
+    "Green",
+    "Brown",
+    "Rainbow"
+  ],
+  "patches": [
+    {
+      "id": "astronaut",
+      "name": "Astronaut",
+      "category": "Space",
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "widthIn": 1.8,
+      "heightIn": 2.2,
+      "licensed": false,
+      "placeholderGlyph": "astronaut",
+      "image": "/patches/astronaut.png",
+      "inStock": true
+    },
+    {
+      "id": "barbie-script",
+      "name": "Barbie Script",
+      "category": "Brand",
+      "colors": [
+        "Pink",
+        "Gold"
+      ],
+      "widthIn": 2.5,
+      "heightIn": 1.2,
+      "licensed": true,
+      "placeholderGlyph": "wordmark",
+      "image": "/patches/barbie-script.png",
+      "inStock": true
+    },
+    {
+      "id": "camera",
+      "name": "Camera",
+      "category": "Accessories",
+      "colors": [
+        "Black",
+        "Pink"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 1.6,
+      "licensed": false,
+      "placeholderGlyph": "camera",
+      "image": "/patches/camera.png",
+      "inStock": true
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly",
+      "category": "Nature",
+      "colors": [
+        "Rainbow",
+        "Green",
+        "Pink"
+      ],
+      "widthIn": 2.1,
+      "heightIn": 1.8,
+      "licensed": false,
+      "placeholderGlyph": "butterfly",
+      "image": "/patches/butterfly.png",
+      "inStock": true
+    },
+    {
+      "id": "finger-heart",
+      "name": "Finger Heart",
+      "category": "Emoji",
+      "colors": [
+        "White",
+        "Red"
+      ],
+      "widthIn": 1.8,
+      "heightIn": 1.8,
+      "licensed": false,
+      "placeholderGlyph": "hand",
+      "image": "/patches/finger-heart.png",
+      "inStock": true
+    },
+    {
+      "id": "evil-eye",
+      "name": "Evil Eye",
+      "category": "Fantasy",
+      "colors": [
+        "Blue",
+        "White"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 1.5,
+      "licensed": false,
+      "placeholderGlyph": "eye",
+      "image": "/patches/evil-eye.png",
+      "inStock": true
+    },
+    {
+      "id": "sneaker-pink-star",
+      "name": "Sneaker Pink Star",
+      "category": "Accessories",
+      "colors": [
+        "Pink",
+        "Rainbow"
+      ],
+      "widthIn": 2.3,
+      "heightIn": 1.4,
+      "licensed": false,
+      "placeholderGlyph": "shoe",
+      "image": "/patches/sneaker-pink-star.png",
+      "inStock": true
+    },
+    {
+      "id": "sneaker-red-black",
+      "name": "Sneaker Red Black",
+      "category": "Accessories",
+      "colors": [
+        "Red",
+        "Black"
+      ],
+      "widthIn": 2.3,
+      "heightIn": 1.4,
+      "licensed": false,
+      "placeholderGlyph": "shoe",
+      "image": "/patches/sneaker-red-black.png",
+      "inStock": true
+    },
+    {
+      "id": "boba-tea",
+      "name": "Boba Tea",
+      "category": "Accessories",
+      "colors": [
+        "White",
+        "Brown"
+      ],
+      "widthIn": 1.4,
+      "heightIn": 2.2,
+      "licensed": false,
+      "placeholderGlyph": "cup",
+      "image": "/patches/boba-tea.png",
+      "inStock": true
+    },
+    {
+      "id": "minion",
+      "name": "Minion",
+      "category": "Brand",
+      "colors": [
+        "Yellow",
+        "Blue"
+      ],
+      "widthIn": 1.5,
+      "heightIn": 2.2,
+      "licensed": true,
+      "placeholderGlyph": "figure",
+      "image": "/patches/minion.png",
+      "inStock": true
+    },
+    {
+      "id": "ice-cream-cone",
+      "name": "Ice Cream Cone",
+      "category": "Accessories",
+      "colors": [
+        "Pink",
+        "Brown"
+      ],
+      "widthIn": 1.2,
+      "heightIn": 2.3,
+      "licensed": false,
+      "placeholderGlyph": "icecream",
+      "image": "/patches/ice-cream-cone.png",
+      "inStock": true
+    },
+    {
+      "id": "taylor-swift",
+      "name": "Taylor Swift",
+      "category": "Brand",
+      "colors": [
+        "White",
+        "Yellow"
+      ],
+      "widthIn": 1.9,
+      "heightIn": 2.2,
+      "licensed": true,
+      "placeholderGlyph": "figure",
+      "image": "/patches/taylor-swift.png",
+      "inStock": true
+    },
+    {
+      "id": "instagram-logo",
+      "name": "Instagram Logo",
+      "category": "Brand",
+      "colors": [
+        "Rainbow"
+      ],
+      "widthIn": 1.7,
+      "heightIn": 1.7,
+      "licensed": true,
+      "placeholderGlyph": "square",
+      "image": "/patches/instagram-logo.png",
+      "inStock": true
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "category": "Emoji",
+      "colors": [
+        "White"
+      ],
+      "widthIn": 1.6,
+      "heightIn": 1.8,
+      "licensed": false,
+      "placeholderGlyph": "ghost",
+      "image": "/patches/ghost.png",
+      "inStock": true
+    },
+    {
+      "id": "hello-kitty",
+      "name": "Hello Kitty",
+      "category": "Brand",
+      "colors": [
+        "White",
+        "Red"
+      ],
+      "widthIn": 1.8,
+      "heightIn": 1.7,
+      "licensed": true,
+      "placeholderGlyph": "figure",
+      "image": "/patches/hello-kitty.png",
+      "inStock": true
+    },
+    {
+      "id": "kuromi",
+      "name": "Kuromi",
+      "category": "Brand",
+      "colors": [
+        "Black",
+        "Pink"
+      ],
+      "widthIn": 1.8,
+      "heightIn": 2.0,
+      "licensed": true,
+      "placeholderGlyph": "figure",
+      "image": "/patches/kuromi.png",
+      "inStock": true
+    },
+    {
+      "id": "peppa-pig",
+      "name": "Peppa Pig",
+      "category": "Brand",
+      "colors": [
+        "Pink",
+        "Red"
+      ],
+      "widthIn": 1.8,
+      "heightIn": 2.0,
+      "licensed": true,
+      "placeholderGlyph": "figure",
+      "image": "/patches/peppa-pig.png",
+      "inStock": true
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo",
+      "category": "Animals",
+      "colors": [
+        "Pink"
+      ],
+      "widthIn": 1.6,
+      "heightIn": 2.2,
+      "licensed": false,
+      "placeholderGlyph": "bird",
+      "image": "/patches/flamingo.png",
+      "inStock": true
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "category": "Superheroes",
+      "colors": [
+        "Red",
+        "Blue"
+      ],
+      "widthIn": 2.2,
+      "heightIn": 2.0,
+      "licensed": true,
+      "placeholderGlyph": "figure",
+      "image": "/patches/spider-man.png",
+      "inStock": true
+    },
+    {
+      "id": "good-vibes",
+      "name": "Good Vibes",
+      "category": "Text",
+      "colors": [
+        "Green",
+        "White"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 1.6,
+      "licensed": false,
+      "placeholderGlyph": "wordmark",
+      "image": "/patches/good-vibes.png",
+      "inStock": true
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket",
+      "category": "Space",
+      "colors": [
+        "White",
+        "Red"
+      ],
+      "widthIn": 1.7,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "rocket",
+      "image": "/patches/rocket.png",
+      "inStock": true
+    },
+    {
+      "id": "race-car",
+      "name": "Race Car",
+      "category": "Vehicles",
+      "colors": [
+        "Red"
+      ],
+      "widthIn": 2.3,
+      "heightIn": 1.3,
+      "licensed": false,
+      "placeholderGlyph": "car",
+      "image": "/patches/race-car.png",
+      "inStock": true
+    },
+    {
+      "id": "soccer-ball",
+      "name": "Soccer Ball",
+      "category": "Sports",
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "widthIn": 1.9,
+      "heightIn": 1.9,
+      "licensed": false,
+      "placeholderGlyph": "ball",
+      "image": "/patches/soccer-ball.png",
+      "inStock": true
+    },
+    {
+      "id": "batman-logo",
+      "name": "Batman Logo",
+      "category": "Superheroes",
+      "colors": [
+        "Black",
+        "Yellow"
+      ],
+      "widthIn": 2.4,
+      "heightIn": 1.3,
+      "licensed": true,
+      "placeholderGlyph": "oval",
+      "image": "/patches/batman-logo.png",
+      "inStock": true
+    },
+    {
+      "id": "superman-logo",
+      "name": "Superman Logo",
+      "category": "Superheroes",
+      "colors": [
+        "Blue",
+        "Red"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": true,
+      "placeholderGlyph": "shield",
+      "image": "/patches/superman-logo.png",
+      "inStock": true
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "category": "Fantasy",
+      "colors": [
+        "Teal",
+        "Purple",
+        "Gold"
+      ],
+      "widthIn": 1.9,
+      "heightIn": 2.1,
+      "licensed": false,
+      "placeholderGlyph": "diamond",
+      "image": "/patches/diamond.png",
+      "inStock": true
+    },
+    {
+      "id": "unicorn",
+      "name": "Unicorn",
+      "category": "Fantasy",
+      "colors": [
+        "Pink",
+        "Rainbow"
+      ],
+      "widthIn": 2.2,
+      "heightIn": 2.5,
+      "licensed": false,
+      "placeholderGlyph": "unicorn",
+      "image": "/patches/unicorn.png",
+      "inStock": true
+    },
+    {
+      "id": "rainbow-heart",
+      "name": "Rainbow Heart",
+      "category": "Hearts",
+      "colors": [
+        "Rainbow"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "heart",
+      "image": "/patches/rainbow-heart.png",
+      "inStock": true
+    },
+    {
+      "id": "blue-heart",
+      "name": "Blue Heart",
+      "category": "Hearts",
+      "colors": [
+        "Blue",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "heart",
+      "image": "/patches/blue-heart.png",
+      "inStock": true
+    },
+    {
+      "id": "hot-pink-heart",
+      "name": "Hot Pink Heart",
+      "category": "Hearts",
+      "colors": [
+        "Hot Pink",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "heart",
+      "image": "/patches/hot-pink-heart.png",
+      "inStock": true
+    },
+    {
+      "id": "red-heart",
+      "name": "Red Heart",
+      "category": "Hearts",
+      "colors": [
+        "Red",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "heart",
+      "image": "/patches/red-heart.png",
+      "inStock": true
+    },
+    {
+      "id": "pink-heart",
+      "name": "Pink Heart",
+      "category": "Hearts",
+      "colors": [
+        "Pink",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "heart",
+      "image": "/patches/pink-heart.png",
+      "inStock": true
+    },
+    {
+      "id": "panda",
+      "name": "Panda",
+      "category": "Animals",
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "widthIn": 1.9,
+      "heightIn": 1.8,
+      "licensed": false,
+      "placeholderGlyph": "animal",
+      "image": "/patches/panda.png",
+      "inStock": true
+    },
+    {
+      "id": "paw-print",
+      "name": "Paw Print",
+      "category": "Animals",
+      "colors": [
+        "Pink",
+        "Gold"
+      ],
+      "widthIn": 1.9,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "paw",
+      "image": "/patches/paw-print.png",
+      "inStock": true
+    },
+    {
+      "id": "pink-star",
+      "name": "Pink Star",
+      "category": "Stars",
+      "colors": [
+        "Pink",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "star",
+      "image": "/patches/pink-star.png",
+      "inStock": true
+    },
+    {
+      "id": "cream-star",
+      "name": "Cream Star",
+      "category": "Stars",
+      "colors": [
+        "White",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "star",
+      "image": "/patches/cream-star.png",
+      "inStock": true
+    },
+    {
+      "id": "rainbow-cloud",
+      "name": "Rainbow Cloud",
+      "category": "Nature",
+      "colors": [
+        "Rainbow",
+        "White"
+      ],
+      "widthIn": 2.2,
+      "heightIn": 1.5,
+      "licensed": false,
+      "placeholderGlyph": "rainbow",
+      "image": "/patches/rainbow-cloud.png",
+      "inStock": true
+    },
+    {
+      "id": "pink-smiley",
+      "name": "Pink Smiley",
+      "category": "Emoji",
+      "colors": [
+        "Pink",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "smiley",
+      "image": "/patches/pink-smiley.png",
+      "inStock": true
+    },
+    {
+      "id": "white-smiley",
+      "name": "White Smiley",
+      "category": "Emoji",
+      "colors": [
+        "White",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "smiley",
+      "image": "/patches/white-smiley.png",
+      "inStock": true
+    },
+    {
+      "id": "sunglasses-emoji",
+      "name": "Sunglasses Emoji",
+      "category": "Emoji",
+      "colors": [
+        "Yellow",
+        "Black"
+      ],
+      "widthIn": 1.9,
+      "heightIn": 1.9,
+      "licensed": false,
+      "placeholderGlyph": "smiley",
+      "image": "/patches/sunglasses-emoji.png",
+      "inStock": true
+    },
+    {
+      "id": "smiley-emoji",
+      "name": "Smiley Emoji",
+      "category": "Emoji",
+      "colors": [
+        "Yellow",
+        "Black"
+      ],
+      "widthIn": 1.9,
+      "heightIn": 1.9,
+      "licensed": false,
+      "placeholderGlyph": "smiley",
+      "image": "/patches/smiley-emoji.png",
+      "inStock": true
+    },
+    {
+      "id": "blue-crown",
+      "name": "Blue Crown",
+      "category": "Princess",
+      "colors": [
+        "Blue",
+        "Gold"
+      ],
+      "widthIn": 2.2,
+      "heightIn": 1.6,
+      "licensed": false,
+      "placeholderGlyph": "crown",
+      "image": "/patches/blue-crown.png",
+      "inStock": true
+    },
+    {
+      "id": "pink-crown",
+      "name": "Pink Crown",
+      "category": "Princess",
+      "colors": [
+        "Pink",
+        "Gold"
+      ],
+      "widthIn": 2.2,
+      "heightIn": 1.6,
+      "licensed": false,
+      "placeholderGlyph": "crown",
+      "image": "/patches/pink-crown.png",
+      "inStock": true
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "category": "Flowers",
+      "colors": [
+        "White",
+        "Yellow"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0,
+      "licensed": false,
+      "placeholderGlyph": "flower",
+      "image": "/patches/daisy.png",
+      "inStock": true
+    },
+    {
+      "id": "pink-bow",
+      "name": "Pink Bow",
+      "category": "Accessories",
+      "colors": [
+        "Hot Pink",
+        "Gold"
+      ],
+      "widthIn": 2.2,
+      "heightIn": 1.7,
+      "licensed": false,
+      "placeholderGlyph": "bow",
+      "image": "/patches/pink-bow.png",
+      "inStock": true
+    },
+    {
+      "id": "mouse-head",
+      "name": "Mouse Head",
+      "category": "Brand",
+      "colors": [
+        "Pink",
+        "Gold"
+      ],
+      "widthIn": 2.0,
+      "heightIn": 1.8,
+      "licensed": true,
+      "placeholderGlyph": "mouse",
+      "image": "/patches/mouse-head.png",
+      "inStock": true
+    },
+    {
+      "id": "guitar",
+      "name": "Guitar",
+      "category": "Accessories",
+      "colors": [
+        "Gold",
+        "Pink"
+      ],
+      "widthIn": 1.3,
+      "heightIn": 2.4,
+      "licensed": false,
+      "placeholderGlyph": "guitar",
+      "image": "/patches/guitar.png",
+      "inStock": true
+    }
+  ]
+}
